@@ -231,7 +231,7 @@ a.br-more{text-underline-offset:3px}
 .crows{border-top:1px solid var(--d-hair)}
 .crows a{display:grid; grid-template-columns:84px minmax(0,1fr) auto; gap:18px; align-items:center; padding:15px 0; border-bottom:1px solid var(--d-hair); text-decoration:none; font-size:17px}
 .crows time{color:var(--d-sub); font-variant-numeric:lining-nums tabular-nums}
-.crows span{font-weight:600}
+.crows span{font-weight:600; min-width:0; overflow-wrap:anywhere}
 .crows i{font-style:normal; font-size:13.5px; color:var(--link)}
 .crows a:hover span{color:var(--accent)}
 
@@ -294,6 +294,7 @@ a.br-more{text-underline-offset:3px}
   .foot-grid{grid-template-columns:1fr; gap:40px} .foot-sign{flex-direction:column; align-items:flex-start}
 }
 @media (max-width:620px){
+  .crows a{grid-template-columns:62px minmax(0,1fr) auto; gap:10px; font-size:15.5px}
   .wrap{padding:0 18px} .hero{padding:0 18px} .topbar-in{padding:14px 18px} .hero-copy{padding-top:108px}
   .sec-head{margin-bottom:36px} .sec-head p{font-size:16.5px}
   .hero-lede{font-size:17.5px}
