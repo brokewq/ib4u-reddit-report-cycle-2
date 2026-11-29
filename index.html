@@ -236,7 +236,8 @@ a.br-more{text-underline-offset:3px}
 .crows a:hover span{color:var(--accent)}
 
 /* ---------- footer ---------- */
-.foot{position:relative; overflow:hidden; background:var(--black); color:var(--bar-sub); padding:48px 0 0}
+.foot{position:relative; overflow:hidden; background:#fff; color:var(--muted); padding:48px 0 0; box-shadow:inset 0 1px 0 var(--line)}
+.foot .mark{color:var(--ink)} .foot .mark img{filter:brightness(0)}
 .foot .wrap{position:relative; z-index:1}
 .foot-k{font:700 17px/1.2 var(--display); color:var(--orange)}
 .foot-close h2{margin-top:16px; max-width:17ch; font:800 clamp(34px,5.2vw,68px)/1 var(--display); letter-spacing:-.04em; color:#fff; text-wrap:balance}
@@ -255,7 +256,7 @@ a.br-more{text-underline-offset:3px}
 .foot-side a b{font:700 17px/1 var(--display); color:#fff}
 .foot-side a:hover b{color:var(--orange)}
 .foot-sign{display:flex; justify-content:space-between; align-items:center; gap:24px; padding:0 0 30px; font-size:13.5px}
-.foot-word{position:relative; margin:0 auto -0.2em; text-align:center; font:800 clamp(140px,31vw,460px)/.74 var(--display); letter-spacing:-.06em; color:transparent; -webkit-text-stroke:1.5px rgba(249,106,22,.42); user-select:none; pointer-events:none}
+.foot-word{position:relative; margin:0 auto -0.26em; text-align:center; font:800 clamp(140px,31vw,460px)/.74 var(--display); letter-spacing:-.06em; color:var(--ink); user-select:none; pointer-events:none}
 
 /* ---------- lightbox ---------- */
 .lb{position:fixed; inset:0; z-index:100; background:rgba(28,20,15,.94); display:grid; place-items:center; padding:64px 70px 28px}
@@ -312,6 +313,14 @@ a.br-more{text-underline-offset:3px}
 @media print{ .nav,.lb{display:none} }
 
 /* ---------- IB4U additions ---------- */
+.dotsent{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+.dots{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;max-width:440px}
+.dots i{aspect-ratio:1;border-radius:50%;background:var(--ink)}
+.dots i.p{background:var(--orange)}
+.dot-big{font:800 clamp(80px,10vw,132px)/.9 var(--display);letter-spacing:-.05em;color:var(--orange)}
+.dot-big small{font-size:.42em;color:var(--ink);letter-spacing:-.03em}
+.dot-key{margin-top:12px;font-size:15px;color:var(--p-sub)} .dot-key b{color:var(--ink)} .dot-key b.kp{color:var(--orange)}
+.dotsent + .sent-note{margin-top:30px}
 .steps.two{grid-template-columns:repeat(2,1fr)}
 .br-ask li small{display:block; margin-top:6px; font:400 15px/1.4 var(--body); letter-spacing:0; color:var(--muted)}
 .br-proof.next{border-style:dashed; box-shadow:none; background:transparent}
@@ -394,19 +403,14 @@ a.br-more{text-underline-offset:3px}
 
 <section class="paper" id="sentiment"><div class="wrap">
   <div class="sec-head">
-    <h2>How Reddit talks about Invisible Braces 4U.</h2>
-    <p>Every Reddit post and comment that names the clinic since 28 Oct and takes a side, scored positive or negative by our brand monitoring.</p>
+    <h2>11 of 16 mentions that took a side were positive.</h2>
+    <p>How Reddit talks about Invisible Braces 4U: every Reddit post and comment that names the clinic since 28 Oct, scored by our brand monitoring.</p>
   </div>
-  <div class="sent">
-    <div class="sent-big"><dd>69%</dd><dt>positive</dt><p>11 positive mentions for every 5 negative, 2.2 to 1.</p></div>
-    <div class="sent-r">
-      <div class="sent-bar"><i class="mp" style="flex:11"></i><i class="mx" style="flex:5"></i></div>
-      <ul class="sent-leg"><li class="mp"><b>11</b>Positive</li><li class="mx"><b>5</b>Negative</li></ul>
-      <p class="sent-note">Counted from posts and comments that are positive or negative. The 5 neutral mentions, such as questions and price quotes, are left out, as are posts and comments later removed.</p>
-      <h3>Where the clinic is discussed</h3>
-      <ul class="sent-subs"><li><span>r/Invisalign</span><i><u style="width:100%"></u></i><b>13</b></li><li><span>r/Liverpool</span><i><u style="width:15%"></u></i><b>2</b></li><li><span>r/BirminghamUK</span><i><u style="width:15%"></u></i><b>2</b></li><li><span>r/manchester</span><i><u style="width:15%"></u></i><b>2</b></li><li><span>r/HENRYUKLifestyle</span><i><u style="width:8%"></u></i><b>1</b></li><li><span>r/Leeds</span><i><u style="width:8%"></u></i><b>1</b></li></ul>
-    </div>
+  <div class="sent dotsent">
+    <div class="dots" role="img" aria-label="11 positive and 5 negative mentions"><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div><p class="dot-big">11<small> / 16</small></p><p class="dot-key"><b class="kp">Orange</b>: positive. <b>Black</b>: negative.</p></div>
   </div>
+  <p class="sent-note">Counted from posts and comments that are positive or negative. The 5 neutral mentions, such as questions and price quotes, are left out, as are posts and comments later removed.</p>
 </div></section>
 
 <section class="field" id="first"><div class="wrap">
