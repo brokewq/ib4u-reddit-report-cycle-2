@@ -347,6 +347,43 @@ a.br-more{text-underline-offset:3px}
 .sent-subs li b{text-align:right; font:800 17px/1 var(--display)}
 @media (max-width:980px){ .steps.two{grid-template-columns:1fr} .sent{grid-template-columns:1fr; gap:36px} }
 @media (max-width:620px){ .sent-subs li{grid-template-columns:120px minmax(0,1fr) 28px} }
+
+/* ---------- brand sentiment since we started ---------- */
+.bs-eye{font:700 12.5px/1.2 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--orange-d);margin-bottom:22px}
+.bs{margin-top:72px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:40px 44px 36px;box-shadow:var(--shadow)}
+.bs-k{font:700 12.5px/1.2 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.bs-top{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px;align-items:center}
+.bs-big{margin-top:14px;font:800 clamp(76px,9.5vw,128px)/.88 var(--display);letter-spacing:-.05em;color:var(--orange)}
+.bs-lead{margin-top:18px;font-size:18px;line-height:1.45;color:var(--ink);max-width:36ch}
+.bs-cells{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.bs-cells div{padding:22px 24px 24px;border-left:1px solid var(--line)} .bs-cells div:first-child{border-left:0}
+.bs-cells .bp{background:var(--orange-soft)}
+.bs-cells h4{display:flex;align-items:center;gap:9px;font:700 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.bs-cells h4 i{width:11px;height:11px;border-radius:3px;background:var(--c)}
+.bs-cells dd{margin-top:18px;font:800 54px/.9 var(--display);letter-spacing:-.04em;color:var(--ink)} .bs-cells .bp dd{color:var(--orange)}
+.bs-cells small{display:block;margin-top:12px;font-size:14px;color:var(--muted)}
+.bp{--c:var(--orange)} .bn{--c:#cdbfae} .bx{--c:var(--ink)}
+.bs-bar{display:flex;gap:4px;height:46px;margin-top:36px;border-radius:12px;overflow:hidden}
+.bs-bar i{display:flex;align-items:center;min-width:0;padding:0 16px;background:var(--c);font:700 15px/1 var(--body);font-style:normal;color:#fff;white-space:nowrap;overflow:hidden}
+.bs-bar i.bn{color:var(--ink)}
+.bs-sov{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px;margin-top:38px;padding-top:34px;border-top:1px solid var(--line)}
+.bs-sov h3{margin-top:12px;font:700 26px/1.15 var(--display);letter-spacing:-.02em}
+.bs-note{margin-top:14px;font-size:14px;line-height:1.5;color:var(--muted);max-width:44ch}
+.bs-subs li{display:grid;grid-template-columns:170px minmax(0,1fr) 42px 26px;gap:14px;align-items:center;padding:9px 0;border-top:1px solid var(--line);font-size:15px}
+.bs-subs li:first-child{border-top:0;padding-top:0}
+.bs-subs li span{font-weight:600;min-width:0;overflow-wrap:anywhere}
+.bs-subs li i{display:block;height:10px;border-radius:5px;background:var(--tint)}
+.bs-subs li u{display:block;height:100%;border-radius:5px;background:var(--orange)}
+.bs-subs li:not(:first-child) u{background:var(--ink)}
+.bs-subs li em{font-style:normal;text-align:right;color:var(--muted);font-size:14px}
+.bs-subs li b{text-align:right;font:800 17px/1 var(--display)}
+@media (max-width:980px){ .bs-top,.bs-sov{grid-template-columns:1fr;gap:30px} }
+@media (max-width:620px){
+  .bs{padding:26px 20px 24px;border-radius:18px;margin-top:56px}
+  .bs-cells div{padding:16px 14px} .bs-cells dd{font-size:38px;margin-top:14px} .bs-cells h4{font-size:10.5px;letter-spacing:.1em;gap:6px} .bs-cells small{font-size:12.5px}
+  .bs-bar{height:38px;margin-top:26px} .bs-bar i{padding:0 10px;font-size:13px} .bs-bar i span{overflow:hidden;text-overflow:clip}
+  .bs-subs li{grid-template-columns:146px minmax(0,1fr) 32px 18px;gap:9px;font-size:13.5px} .bs-subs li span{overflow-wrap:normal;letter-spacing:-.01em}
+}
 </style></head><body>
 
 <div class="topbar" id="top"><div class="topbar-in"><span class="mark"><img src="m81-logo.png" alt=""><b>M81</b></span><span class="topbar-for">Prepared for Invisible Braces 4U</span></div></div>
@@ -407,11 +444,27 @@ a.br-more{text-underline-offset:3px}
     <h2>11 positive mentions on Reddit, against 5 negative.</h2>
     <p>How Reddit talks about Invisible Braces 4U: every Reddit post and comment that names the clinic since 28 Oct, scored by our brand monitoring.</p>
   </div>
+  <p class="bs-eye">This cycle, since 28 Oct</p>
   <div class="sent dotsent">
     <div class="dots" role="img" aria-label="11 positive and 5 negative mentions"><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i></i><i></i><i></i><i></i><i></i></div>
     <div><p class="dot-big">11<i>:</i><b>5</b></p><p class="dot-key"><b class="kp">Positive</b> to <b>negative</b>. Orange dots are positive, black are negative.</p></div>
   </div>
   <p class="sent-note">Counted from posts and comments that are positive or negative. The 5 neutral mentions, such as questions and price quotes, are left out, as are posts and comments later removed.</p>
+
+  <div class="bs">
+    <p class="bs-eye">Since we started, 27 Sep to 29 Nov 2026</p>
+    <div class="bs-top">
+      <div><p class="bs-k">Positive share of brand mentions</p><p class="bs-big">60%</p>
+        <p class="bs-lead"><b>30 of 50</b> Reddit mentions of the clinic read positive. Only 8 read negative.</p></div>
+      <div class="bs-cells"><div class="bp"><h4><i></i>Positive</h4><dd>30</dd><small>60% of mentions</small></div><div class="bn"><h4><i></i>Neutral</h4><dd>12</dd><small>24% of mentions</small></div><div class="bx"><h4><i></i>Negative</h4><dd>8</dd><small>16% of mentions</small></div></div>
+    </div>
+    <div class="bs-bar" role="img" aria-label="30 positive, 12 neutral, 8 negative"><i class="bp" style="flex:30"><span>60% positive</span></i><i class="bn" style="flex:12"><span>24%</span></i><i class="bx" style="flex:8"><span>16%</span></i></div>
+    <div class="bs-sov">
+      <div><p class="bs-k">Share of voice</p><h3>r/Invisalign carries 66% of the conversation.</h3>
+        <p class="bs-note">Mentions by subreddit, from the same 50 posts and comments. r/Invisalign is the main forum for aligner patients, and where most of our threads went live.</p></div>
+      <ol class="bs-subs"><li><span>r/Invisalign</span><i><u style="width:100.0%"></u></i><em>66%</em><b>33</b></li><li><span>r/HENRYUKLifestyle</span><i><u style="width:15.2%"></u></i><em>10%</em><b>5</b></li><li><span>r/BirminghamUK</span><i><u style="width:9.1%"></u></i><em>6%</em><b>3</b></li><li><span>r/AskUK</span><i><u style="width:9.1%"></u></i><em>6%</em><b>3</b></li><li><span>r/Liverpool</span><i><u style="width:6.1%"></u></i><em>4%</em><b>2</b></li><li><span>r/manchester</span><i><u style="width:6.1%"></u></i><em>4%</em><b>2</b></li><li><span>r/LondonLadies</span><i><u style="width:3.0%"></u></i><em>2%</em><b>1</b></li><li><span>r/lineup_sweep</span><i><u style="width:3.0%"></u></i><em>2%</em><b>1</b></li></ol>
+    </div>
+  </div>
 </div></section>
 
 <section class="field" id="first"><div class="wrap">
